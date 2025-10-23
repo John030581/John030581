@@ -1,4 +1,4 @@
-<h1 align="center">Blockchain & Web Developer Oleh lekh</h1>
+<h1 align="center">Blockchain & Web Developer</h1>
 <h3 align="center">Speed, Efficiency, Optimization</h3>
 
 <p align="justify">
